@@ -19,3 +19,9 @@ Features may include:
   * Once you're done you run a command for starting a pr, I'm not yet clear on the name`
     Now all the reports get grouped into a PR, no need to write any description, that's in your reports.
 * The `.ignore.yaml` file resets the scope of the folder it's placed in, and will have an include mechanism, meaning you can include the root `-/.ignore.yaml` or any ignore provided by an installed package if you'd like. 
+
+## Automation
+
+One of my biggest pet-peeves is the inability to group and reference inside of githubs yaml files.
+I'd like my pipelines to be a simple scriptable interface, like maybe a sandboxed `.js` sdk, where you can run if statements and have static variables if you'd like.
+Perhaps a dsl like language is the best course of action here?
