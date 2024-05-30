@@ -30,3 +30,8 @@ Features may include:
 One of my biggest pet-peeves is the inability to group and reference inside of githubs yaml files.
 I'd like my pipelines to be a simple scriptable interface, like maybe a sandboxed `.js` sdk, where you can run if statements and have static variables if you'd like.
 Perhaps a dsl like language is the best course of action here?
+
+## UX
+
+Instead of "native applications" like the inventor of Grace will be doing.
+I'd rather just have comprehensive plugins for IDE's like vscode's git tools.
