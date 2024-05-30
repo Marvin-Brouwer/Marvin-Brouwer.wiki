@@ -1,0 +1,20 @@
+I really like the idea of https://github.com/ScottArbeit/Grace. However, I'm not sure if what we need is another CLI utility.
+
+I'd like to have some source control that just watches... and that's it.
+
+Features may include:
+* Branches based on features by code, you work on a feature and you either switch or finish
+* Like Grace, all your changes are tracked, however not sent to a server.
+* When you switch a branch it switches EVERYTHING, using junctions/symlinks like pnpm.
+  So no stashing
+* Pr's are handled server-side, there is no client side merging.
+* A pr is not a merge-request, it's finishing your feature and then the CI pipeline kicks in.
+  Only when that's done, your feature is done.
+* The repo files are superficial, meaning instead of a .git folder etc, you have a `.repo.yaml` and a `.repo/` folder for internal stuff
+  Maybe a `.pipelines/` for automation, but I'm not sold on the name yet.
+* When you don't have a server running in your folder all you see is the readonly default folder showing your main's `.repo.yaml`, `.repo/`, and whatever's necessary
+  * Then when running `sm watch` it switches the junction to your last opened branch (or main).
+* When running in server mode, you get a REPL with few commands, like: `report`, `restore`, simple verbs
+  * You `report` changes by selecting them and writing a message, this gets pushed
+  * Once you're done you run a command for starting a pr, I'm not yet clear on the name`
+    Now all the reports get grouped into a PR, no need to write any description, that's in your reports.
