@@ -10,7 +10,7 @@ Features may include:
 * Pr's are handled server-side, there is no client side merging.
 * A pr is not a merge-request, it's finishing your feature and then the CI pipeline kicks in.
   Only when that's done, your feature is done.
-* The repo files are superficial, meaning instead of a .git folder etc, you have a `.repo.yaml` and a `.repo/` folder for internal stuff
+* The repo file's names are superficial, meaning instead of a .git folder etc, you have a `.repo.yaml` and a `.repo/` folder for internal stuff
   Maybe a `.pipelines/` for automation, but I'm not sold on the name yet.
 * When you don't have a server running in your folder all you see is the readonly default folder showing your main's `.repo.yaml`, `.repo/`, and whatever's necessary
   * Then when running `sm watch` it switches the junction to your last opened branch (or main).
