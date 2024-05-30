@@ -18,3 +18,4 @@ Features may include:
   * You `report` changes by selecting them and writing a message, this gets pushed
   * Once you're done you run a command for starting a pr, I'm not yet clear on the name`
     Now all the reports get grouped into a PR, no need to write any description, that's in your reports.
+* The `.ignore.yaml` file resets the scope of the folder it's placed in, and will have an include mechanism, meaning you can include the root `-/.ignore.yaml` or any ignore provided by an installed package if you'd like. 
