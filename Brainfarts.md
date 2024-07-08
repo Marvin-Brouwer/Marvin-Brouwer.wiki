@@ -35,3 +35,7 @@ Perhaps a dsl like language is the best course of action here?
 
 Instead of "native applications" like the inventor of Grace will be doing.
 I'd rather just have comprehensive plugins for IDE's like vscode's git tools.
+
+## See also:
+
+- https://github.com/Mohamedjcali/aya?ref=dailydev
