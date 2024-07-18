@@ -33,6 +33,14 @@ And: https://www.youtube.com/watch?v=RAelLqnnOp0
 We still need to support this though.
 For the hooks use TS in a `.hooks` folder _**in the repo**_, then use "use server" or "use client" to scope, if none, it runs both.
 
+It should be configurable but not be disabelable(with the lack of a better word),  
+but, the hooks should have a max runtime. By default:
+
+* Pre-commit (or its equivalent): 50ms
+* Pre-push (or its equivalent): 2s
+
+If they take longer, you can't commit them, if they take longer after committing you get a warning and the result of the hook is ignored.
+
 ## Automation
 
 One of my biggest pet-peeves is the inability to group and reference inside of githubs yaml files.
