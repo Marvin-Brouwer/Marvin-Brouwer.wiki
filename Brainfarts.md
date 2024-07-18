@@ -25,6 +25,14 @@ Features may include:
     Now all the reports get grouped into a PR, no need to write any description, that's in your reports.
 * The `.ignore.yaml` file resets the scope of the folder it's placed in, and will have an include mechanism, meaning you can include the root `-/.ignore.yaml` or any ignore provided by an installed package if you'd like. 
 
+## hooks
+
+See: https://youtu.be/LL01pLjcR5s?si=mKdQF1mWJiRacFpQ
+And: https://www.youtube.com/watch?v=RAelLqnnOp0
+
+We still need to support this though.
+For the hooks use TS in a `.hooks` folder _**in the repo**_, then use "use server" or "use client" to scope, if none, it runs both.
+
 ## Automation
 
 One of my biggest pet-peeves is the inability to group and reference inside of githubs yaml files.
